@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>안세영 화이팅! 56연승 응원 · Cheer Up, An Se-young!</title>
+<meta name="description" content="안세영 화이팅! 56연승을 함께 응원해요. 비공식 팬 사이트 / Cheer up, An Se-young! An unofficial fan site for her 56-match winning streak">
+<meta property="og:image" content="og.png"><meta property="og:title" content="안세영 화이팅! 56연승 응원 · Cheer Up, An Se-young!"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--ink:#070d22;--navy:#10204a;--red:#d4202d;--gold:#c9a24b;--paper:#f6f3ec;--line:#d8d1c1;--mut:#6a7089;--disp:Impact,'Arial Narrow','Haettenschweiler','Malgun Gothic',sans-serif}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+.top{position:sticky;top:0;z-index:30;display:flex;justify-content:space-between;align-items:center;padding:10px 22px;background:rgba(7,13,34,.94);backdrop-filter:blur(6px);color:#fff;border-bottom:1px solid #ffffff22}
+.top b{white-space:nowrap;font-family:var(--disp);font-weight:400;letter-spacing:3px;font-size:16px}
+.top b i{font-style:normal;color:var(--gold)}
+.lang{display:flex;gap:2px;border:1px solid #ffffff55}
+.lang button{white-space:nowrap;border:0;background:transparent;color:#fff;padding:6px 14px;font-weight:700;font-size:12px;letter-spacing:1px;cursor:pointer}
+.lang button.on{background:#fff;color:var(--ink)}
+
+/* ===== POSTER ===== */
+.poster{position:relative;background:var(--ink);color:#fff;overflow:hidden;min-height:700px}
+.poster .bg{position:absolute;inset:-30px;background:radial-gradient(ellipse at 70% 20%,#3a1a3f 0,#0b1030 60%,#070d22 100%);filter:blur(26px) saturate(.8) brightness(.35)}
+.poster .glow{position:absolute;inset:0;background:radial-gradient(ellipse at 72% 40%,#d4202d66,transparent 55%),linear-gradient(100deg,#070d22 25%,transparent 70%)}
+.poster .stripe{position:absolute;left:-10%;top:0;bottom:0;width:62%;background:repeating-linear-gradient(115deg,transparent 0 28px,#ffffff08 28px 30px)}
+.poster .photo{position:absolute;right:0;top:0;bottom:0;width:62%;background:none;-webkit-mask-image:linear-gradient(to left,#000 62%,transparent 100%),linear-gradient(to top,transparent 0,#000 22%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to left,#000 62%,transparent 100%),linear-gradient(to top,transparent 0,#000 22%);mask-composite:intersect;filter:contrast(1.08) saturate(1.1)}
+.poster .in{position:relative;z-index:3;max-width:1180px;margin:0 auto;padding:44px 22px 36px;min-height:700px;display:flex;flex-direction:column;justify-content:space-between}
+.kick{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:700;letter-spacing:3px;color:var(--gold);text-transform:uppercase}
+.kick:before{content:"";width:44px;height:2px;background:var(--gold)}
+.livepill{display:inline-flex;align-items:center;gap:8px;border:1px solid #ffffff66;padding:5px 12px;margin-top:14px;font-size:12px;letter-spacing:2px;font-weight:700;width:fit-content}
+.livepill i{width:9px;height:9px;border-radius:50%;background:#ff3b3b;animation:pulse 1.3s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #ff3b3b99}100%{box-shadow:0 0 0 12px #ff3b3b00}}
+.num56{font-family:var(--disp);font-size:clamp(150px,26vw,330px);line-height:.82;letter-spacing:-4px;color:transparent;-webkit-text-stroke:3px #fff;position:relative;margin-top:6px}
+.num56 b{font-weight:400;background:linear-gradient(180deg,#fff 10%,#ffd9db 40%,var(--red) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:0;filter:drop-shadow(0 8px 0 #0008)}
+.wl{font-family:var(--disp);font-size:clamp(26px,4.2vw,52px);letter-spacing:10px;margin-top:6px;color:#fff}
+.wl em{font-style:normal;color:var(--gold)}
+.nm{font-family:var(--disp);font-size:clamp(40px,6.4vw,92px);line-height:1;letter-spacing:3px;margin-top:22px;color:#fff;text-transform:uppercase}
+.nm small{display:block;font-family:'Malgun Gothic',sans-serif;font-weight:900;font-size:.3em;letter-spacing:12px;color:var(--gold);margin-top:6px}
+.clk{margin-top:22px}
+.clk .lb{font-size:12px;letter-spacing:2px;color:#c5cbe0;font-weight:700;margin-bottom:8px}
+.clk .t{display:flex;gap:0}
+.clk .t div{padding:6px 18px 6px 0;margin-right:18px;border-right:1px solid #ffffff44}
+.clk .t div:last-child{border:0}
+.clk .t b{font-family:var(--disp);font-weight:400;font-size:clamp(30px,4.4vw,52px);line-height:1;font-variant-numeric:tabular-nums;display:block}
+.clk .t i{font-style:normal;font-size:10px;letter-spacing:2px;color:var(--gold);font-weight:700}
+.clk .t .odo{display:flex;font-size:clamp(30px,4.4vw,52px)}.odo{display:inline-flex;font-family:var(--disp);font-weight:400;font-size:clamp(30px,4.4vw,52px);line-height:1;height:1em;overflow:hidden;vertical-align:top}
+.odo .d{display:block;height:1em;width:.58em;overflow:hidden;position:relative}
+.odo .d>span{display:block;transition:transform .55s cubic-bezier(.16,1.1,.3,1),filter .55s;will-change:transform}
+.odo .d>span em{display:block;height:1em;line-height:1;font-style:normal;text-align:center;font-size:1em;letter-spacing:0;color:inherit}
+.odo .d.mv>span{filter:blur(1.2px)}
+.odo .d.hot>span{color:var(--gold)}
+.cc{font-family:var(--disp);font-size:clamp(22px,3vw,34px);color:var(--gold);font-variant-numeric:tabular-nums;line-height:1;opacity:.9;min-width:1.2em;display:block;text-align:left}
+.sweep{position:relative;height:3px;margin-top:12px;background:#ffffff22;overflow:hidden;max-width:520px}
+.sweep i{position:absolute;left:0;top:0;bottom:0;width:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,#d4202d,#ffd9a0,#fff);box-shadow:0 0 12px #ff5a5a}
+.num56.beat b{animation:beat .45s ease-out}
+@keyframes beat{0%{filter:drop-shadow(0 8px 0 #0008) brightness(1.5)}100%{filter:drop-shadow(0 8px 0 #0008) brightness(1)}}
+.credit{position:absolute;right:14px;bottom:8px;z-index:4;font-size:10px;color:#ffffff99;letter-spacing:.5px}
+
+/* ===== BODY ===== */
+main{max-width:1080px;margin:0 auto;padding:10px 22px 70px}
+.sec{margin-top:54px}
+.sec h2{display:flex;align-items:baseline;gap:14px;font-size:13px;letter-spacing:3px;font-weight:800;text-transform:uppercase;border-top:2px solid var(--ink);padding-top:12px;margin-bottom:18px}
+.sec h2 span{font-family:var(--disp);font-weight:400;font-size:22px;color:var(--red);letter-spacing:1px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);background:#fff}
+.card{padding:20px 18px;border-right:1px solid var(--line);position:relative}
+.card:last-child{border-right:0}
+.card .l{font-size:11px;letter-spacing:2px;font-weight:800;color:var(--mut);text-transform:uppercase;margin-bottom:10px}
+.card .v{font-family:var(--disp);font-size:46px;line-height:1;font-variant-numeric:tabular-nums}
+.card .v small{font-family:'Malgun Gothic',sans-serif;font-size:14px;font-weight:700;color:var(--mut);margin-left:4px}
+.card .s{font-size:12px;color:var(--mut);margin-top:10px;line-height:1.5}
+.card.hl{background:var(--ink);color:#fff}.card.hl .l,.card.hl .s{color:#aab2cf}.card.hl .v{color:var(--gold)}
+.road{background:#fff;border:1px solid var(--line);padding:22px}
+.dots{display:grid;grid-template-columns:repeat(30,1fr);gap:4px;margin-bottom:14px}
+.dots i{aspect-ratio:1;background:#e4dfd2;border-radius:1px}
+.dots i.w{background:var(--navy)}
+.dots i.last{background:var(--red);animation:pulse2 1s infinite}
+.dots i.m59{outline:2px solid var(--gold);outline-offset:1px}
+.dots i.m60{background:#fff;border:2px dashed var(--red)}
+@keyframes pulse2{50%{opacity:.35}}
+.bar{height:6px;background:#e4dfd2}.bar div{height:100%;width:0;background:linear-gradient(90deg,var(--navy),var(--red));transition:width 1.6s}
+.leg{display:flex;flex-wrap:wrap;gap:18px;font-size:12px;font-weight:700;margin-top:12px;color:var(--mut)}
+.leg b{display:inline-block;width:10px;height:10px;margin-right:6px;vertical-align:-1px}
+.roadtxt{margin-top:12px;font-weight:800;font-size:15px}
+.next{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);background:#fff}
+.cd{background:var(--ink);color:#fff;padding:24px}
+.cd .l{font-size:11px;letter-spacing:2px;color:#aab2cf;font-weight:700;line-height:1.6}
+.cd .v{font-family:var(--disp);font-size:clamp(40px,6vw,64px);color:var(--gold);margin:12px 0 6px;font-variant-numeric:tabular-nums}
+.cd .s{font-size:12px;color:#aab2cf}
+.sched{list-style:none;padding:8px 20px}
+.sched li{display:flex;justify-content:space-between;gap:8px;padding:12px 0;border-bottom:1px solid var(--line);font-weight:700;font-size:14px}
+.sched li:last-child{border:0}
+.sched .done b{color:#0e8a46}.sched .now{background:linear-gradient(90deg,#d4202d12,transparent)}
+.tag{font-size:10px;font-weight:800;padding:3px 9px;border:1px solid var(--ink);letter-spacing:1px}
+.rec{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);background:#fff}
+.rec .card .v{font-size:56px}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.gal figure{position:relative;overflow:hidden;background:#000}
+.gal img{display:block;width:100%;aspect-ratio:1.25/1;object-fit:cover;filter:contrast(1.05)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 14px 10px;color:#fff;font-size:12px;font-weight:700;letter-spacing:1px;background:linear-gradient(transparent,#000c)}
+.gal .a{grid-column:span 2}.gal .a img{aspect-ratio:2.4/1;object-position:100% 40%}
+.stage{background:var(--ink);padding:0;border:1px solid var(--ink)}
+.stage .ratio{position:relative;padding-top:56.25%;background:#000}
+.stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.stage .cap{display:flex;justify-content:space-between;gap:8px;padding:10px 14px;color:#fff;font-size:12px;font-weight:700;letter-spacing:1px}
+.stage .cap em{font-style:normal;color:var(--gold)}
+.pick{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--ink);border-top:0;background:#fff}
+.pick button{flex:1 1 auto;border:0;border-right:1px solid var(--line);background:#fff;padding:11px 14px;font-weight:800;font-size:12px;letter-spacing:.5px;cursor:pointer;color:var(--ink)}
+.pick button:last-child{border-right:0}
+.pick button.on{background:var(--red);color:#fff}
+.chart{background:#fff;border:1px solid var(--line);padding:22px}
+.yr{display:flex;align-items:flex-end;gap:10px;height:230px;border-bottom:2px solid var(--ink);padding:0 4px;position:relative}
+.yr .c{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;position:relative}
+.yr .bar2{width:100%;max-width:64px;background:var(--navy);position:relative;transition:height 1.2s cubic-bezier(.2,.9,.2,1);height:0}
+.yr .c.last .bar2{background:linear-gradient(180deg,var(--red),#8f1119)}
+.yr .pc{font-family:var(--disp);font-size:20px;margin-bottom:4px}
+.yr .c.last .pc{color:var(--red)}
+.yrl{display:flex;gap:10px;padding:6px 4px 0}
+.yrl div{flex:1;text-align:center;font-size:12px;font-weight:800;color:var(--mut)}
+.yrl small{display:block;font-weight:600;font-size:10px}
+.note2{font-size:12px;color:var(--mut);margin-top:12px;line-height:1.6}
+.hb{display:grid;grid-template-columns:110px 1fr 62px;gap:10px;align-items:center;margin:9px 0;font-weight:800;font-size:14px}
+.hb .t{height:18px;background:#e9e4d6;position:relative}
+.hb .t i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--navy);transition:width 1.2s cubic-bezier(.2,.9,.2,1)}
+.hb.an .t i{background:linear-gradient(90deg,var(--red),#8f1119)}
+.hb .p{text-align:right;font-family:var(--disp);font-size:20px;font-variant-numeric:tabular-nums}
+.hb small{display:block;font-weight:600;font-size:11px;color:var(--mut)}
+.gap{display:flex;gap:0;margin-top:16px;border:1px solid var(--ink)}
+.gap div{flex:1;padding:14px 16px}
+.gap div+div{border-left:1px solid var(--ink);background:var(--ink);color:#fff}
+.gap b{font-family:var(--disp);font-size:36px;font-weight:400;display:block;line-height:1.1}
+.gap div+div b{color:var(--gold)}
+.gap span{font-size:12px;color:var(--mut);font-weight:700}.gap div+div span{color:#aab2cf}
+.pt{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line)}
+.pt td,.pt th{padding:11px 14px;border-bottom:1px solid var(--line);text-align:left;font-size:14px;font-weight:700}
+.pt th{font-size:11px;letter-spacing:2px;color:var(--mut);text-transform:uppercase}
+.pt tr.an td{background:#d4202d0f}.pt tr.an td:first-child{border-left:4px solid var(--red)}
+.pt td.age{font-family:var(--disp);font-size:20px}
+.dd{display:grid;grid-template-columns:repeat(20,1fr);gap:4px;margin-bottom:6px}.dd i{aspect-ratio:1;background:var(--navy)}.dd i.l{background:var(--red)}.dd i.e{background:#e9e4d6}
+#pg{display:none}.livepill.off{background:#ffffff22}.livepill.off i{background:#aaa;animation:none}
+.foot{font-size:11px;color:var(--mut);line-height:1.8;margin-top:50px;border-top:1px solid var(--line);padding-top:16px}
+@media(max-width:820px){
+ .top{padding:10px 14px}.top b{font-size:13px;letter-spacing:1px}.lang button{padding:6px 10px}
+ .poster{min-height:0}
+ .poster .photo{width:100%;height:56%;bottom:auto;background-position:50% 0;background-size:cover;-webkit-mask-image:linear-gradient(to top,transparent 0,#000 55%);mask-image:linear-gradient(to top,transparent 0,#000 55%)}
+ .poster .glow{background:linear-gradient(180deg,transparent 20%,#070d22 62%)}
+ .poster .in{min-height:0;padding-top:min(62vw,300px)}
+ .cards{grid-template-columns:repeat(2,1fr)}.card:nth-child(2){border-right:0}.card:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ .next,.rec{grid-template-columns:1fr}.rec .card{border-right:0;border-bottom:1px solid var(--line)}
+ .gal{grid-template-columns:1fr}.gal .a{grid-column:auto}.gal .a img{aspect-ratio:1.6/1}
+ .dots{grid-template-columns:repeat(20,1fr)}
+ html{scroll-snap-type:y mandatory;scroll-padding-top:46px}
+ .poster,.sec{scroll-snap-align:start;scroll-snap-stop:always}
+ .poster{min-height:calc(100svh - 46px)}
+ .sec{margin-top:0;min-height:calc(100svh - 46px);display:flex;flex-direction:column;justify-content:center;padding-top:20px;padding-bottom:70px}
+ .sec[hidden]{display:none}
+ .foot{scroll-snap-align:end}
+ #pg{display:block;position:fixed;right:10px;top:56px;z-index:40;background:rgba(7,13,34,.92);color:#fff;font-family:var(--disp);letter-spacing:2px;font-size:13px;padding:6px 10px;border:1px solid #ffffff44}
+ #pg i{font-style:normal;color:var(--gold)}
+ .gap b{font-size:26px;white-space:nowrap}.gap div{padding:12px}
+ .yr{height:200px}.hb{grid-template-columns:78px 1fr 54px}
+ .clk .t div{padding-right:12px;margin-right:12px}
+}
+
+/* ===== v3 additions ===== */
+.big{display:flex;align-items:baseline;gap:12px;margin:-4px 0 14px;flex-wrap:wrap}
+.big b{font-family:var(--disp);font-weight:400;font-size:64px;line-height:.95;color:var(--red);font-variant-numeric:tabular-nums}
+.big span{font-size:13px;font-weight:800;color:var(--ink);line-height:1.4;flex:1;min-width:120px}
+.fun{margin-top:14px;background:var(--ink);color:#fff;padding:16px;border:1px solid var(--ink);position:relative;overflow:hidden}
+.fun .fl{font-size:11px;letter-spacing:2px;font-weight:800;color:var(--gold);margin-bottom:10px}
+.fun .fs{font-size:12px;color:#aab2cf;line-height:1.6;margin-top:10px}
+.fun button.go{border:2px solid var(--gold);background:transparent;color:#fff;font-weight:800;font-size:14px;padding:11px 16px;cursor:pointer;letter-spacing:1px}
+.fun button.go:active{background:var(--gold);color:var(--ink)}
+.cheer{text-align:center}
+#cheerBtn{width:150px;height:150px;border-radius:50%;border:4px solid var(--gold);background:radial-gradient(circle at 35% 30%,#ff5a66,var(--red) 60%,#7a0f18);color:#fff;font-size:60px;cursor:pointer;box-shadow:0 8px 0 #0006;transition:transform .08s;user-select:none;-webkit-tap-highlight-color:transparent}
+#cheerBtn:active,#cheerBtn.tap{transform:scale(.9) translateY(4px);box-shadow:0 2px 0 #0006}
+.cheer .cn{font-family:var(--disp);font-size:46px;color:var(--gold);line-height:1;margin-top:14px;font-variant-numeric:tabular-nums}
+.fx{position:fixed;pointer-events:none;z-index:99;font-size:28px;animation:fly 1.1s ease-out forwards}
+@keyframes fly{0%{opacity:1;transform:translate(0,0) scale(.6)}100%{opacity:0;transform:translate(var(--dx),-170px) scale(1.5) rotate(var(--rot))}}
+.dots i.fall{animation:dom .6s ease both}
+@keyframes dom{0%{transform:none}35%{transform:rotate(70deg) scale(.7);background:var(--red)}100%{transform:none}}
+.pred{display:flex;gap:10px}.pred button{flex:1}
+.predr{min-height:48px}
+.lossrow{display:flex;align-items:center;gap:8px;margin:7px 0;font-weight:800;font-size:13px}
+.lossrow .nmx{width:70px;flex:none}
+.lossrow .xs{flex:1;display:flex;flex-wrap:wrap;gap:3px}
+.lossrow .xs i{font-style:normal;color:var(--red);font-weight:900;font-size:15px;line-height:1;opacity:0;animation:pop .3s forwards}
+.lossrow.an .xs i{color:var(--gold);font-size:22px}
+.lossrow .cnt{font-family:var(--disp);font-size:20px;width:30px;text-align:right}
+@keyframes pop{from{opacity:0;transform:scale(2)}to{opacity:1;transform:none}}
+.quiz{background:var(--ink);color:#fff;padding:18px;border:1px solid var(--ink)}
+.quiz .qn{font-size:11px;letter-spacing:2px;color:var(--gold);font-weight:800}
+.quiz .q{font-size:19px;font-weight:800;line-height:1.4;margin:10px 0 14px}
+.quiz .opt{display:block;width:100%;text-align:left;margin:8px 0;padding:13px 14px;border:1px solid #ffffff55;background:transparent;color:#fff;font-weight:800;font-size:15px;cursor:pointer}
+.quiz .opt.ok{background:#0e8a46;border-color:#0e8a46}.quiz .opt.no{background:var(--red);border-color:var(--red)}
+.quiz .ex{font-size:12px;color:#aab2cf;line-height:1.6;margin-top:10px}
+.quiz .sc{font-family:var(--disp);font-size:70px;color:var(--gold);line-height:1}
+.mini{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);background:#fff;margin-top:12px}
+.mini .card{padding:12px 14px}.mini .card:nth-child(2n){border-right:0}.mini .card:nth-child(-n+2){border-bottom:1px solid var(--line)}
+.mini .card .v{font-size:34px}
+.hb .t.big2{height:16px}
+@media(max-width:820px){
+ .sec{justify-content:flex-start;padding-top:16px;padding-bottom:16px;max-height:none}
+ .sec>.chart,.sec>.road{flex:1;display:flex;flex-direction:column;justify-content:space-around}
+ .sec>.chart>div:not(.gap):not(.dd),.sec>.road>div{width:100%}
+ .dots{grid-template-columns:repeat(10,1fr);gap:5px}
+ .fun.grow{flex:1;display:flex;flex-direction:column;justify-content:center}
+ .big b{font-size:60px}
+ .gal{grid-template-columns:1fr 1fr}.gal .a{grid-column:span 2}.gal .a img{aspect-ratio:2.2/1}.gal img{aspect-ratio:1.5/1}
+ .pick{display:grid;grid-template-columns:1fr 1fr}.pick button{padding:8px 6px;font-size:11px;border-bottom:1px solid var(--line)}
+ .rec{grid-template-columns:1fr}.rec .card .v{font-size:40px}
+ .rec .card{padding:12px 16px}
+ .hb{margin:6px 0}
+}
+@media(max-width:820px){
+ .card{padding:11px 12px}.card .l{margin-bottom:6px;font-size:10px;letter-spacing:1px}.card .v{font-size:38px}.card .s{margin-top:6px;font-size:11px;line-height:1.35}
+ .card.hl .v[style]{font-size:24px!important}
+ .big{margin:-6px 0 10px}.big b{font-size:52px}.big span{font-size:12px}
+ .note2{font-size:10.5px;line-height:1.45;margin-top:8px}
+ .hb{margin:4px 0;font-size:13px;gap:8px}.hb small{font-size:10px;line-height:1.25}.hb .p{font-size:18px}.hb .t{height:14px}
+ .pt td,.pt th{padding:7px 10px;font-size:13px}.pt td.age{font-size:17px}
+ .mini .card{padding:7px 10px}.mini .card .v{font-size:24px}.mini .card .s{font-size:10px;margin-top:3px}
+ .gap div{padding:8px 10px}.gap b{font-size:24px}.gap span{font-size:11px}
+ .chart{padding:12px}.road{padding:14px}
+ #cheerBtn{width:120px;height:120px;font-size:48px}.cheer .cn{font-size:38px;margin-top:10px}
+ .fun{padding:12px;margin-top:10px}.fun .fs{font-size:11px;margin-top:6px}
+ .lossrow{margin:4px 0}.lossrow .xs i{font-size:13px}.lossrow.an .xs i{font-size:18px}
+ .sec h2{margin-bottom:12px}
+ .dd{gap:3px}
+}
+.fun.cheer{align-items:center}
+@media(max-width:820px){
+ .lossrow .xs{gap:1px}.lossrow .xs i{font-size:11px}.lossrow.an .xs i{font-size:18px}.lossrow .nmx{width:64px}
+ .quiz{display:flex;flex-direction:column;justify-content:center;padding:22px}.quiz .q{font-size:23px}.quiz .opt{padding:18px 14px;font-size:17px;margin:10px 0}.quiz .ex{font-size:13px}
+}
+@media(max-width:820px){#poty td,#poty th{padding:13px 10px}#poty td.age{font-size:20px}}
+.lossrow .nmx{white-space:nowrap}
+@media(max-width:820px){.lossrow .nmx{width:84px;font-size:12px}.lossrow .xs i{font-size:10px}.lossrow .xs{gap:0}.lossrow.an .xs i{font-size:16px}}
+
+.gm{text-align:center}.gm .gt{font-size:12px;letter-spacing:2px;color:var(--gold);font-weight:800}
+.gm .gn{font-family:var(--disp);font-size:120px;line-height:1;color:#fff;font-variant-numeric:tabular-nums;margin:10px 0 2px}
+.gm .gn.hit{color:var(--gold);text-shadow:0 0 24px #f5c542}.gm .gtg{font-size:14px;color:#aab2cf;font-weight:700}
+.gm .gb{display:block;width:100%;margin:14px 0 10px;padding:18px;border:0;background:var(--red);color:#fff;font-weight:800;font-size:20px;cursor:pointer;letter-spacing:2px}
+.gm .gb:active{transform:translateY(3px)}.gm .gm1{font-size:15px;font-weight:800;min-height:44px;line-height:1.45}
+.gm .gs{font-size:12px;color:#aab2cf;line-height:1.7;margin-top:6px}
+@media(max-width:820px){.gm .gn{font-size:104px}}
+
+/* ===== v6: 응원 버튼 리디자인 + 번호 배지 + 모바일 글자 키움 ===== */
+.sec h2 span{background:var(--ink);color:#fff;font-family:'Pretendard','Malgun Gothic',system-ui,sans-serif;font-size:13px;font-weight:800;letter-spacing:1px;padding:4px 9px;border-radius:4px;line-height:1.1}
+.sec h2 span::before{content:'No.';font-size:10px;opacity:.65;margin-right:3px}
+.sec h2 b{font-size:14px}
+.fun.cheer{background:radial-gradient(ellipse at 50% 38%,#2a1230 0,#0b1030 55%,#070d22 100%)}
+.cheer .cbwrap{position:relative;width:176px;height:176px;margin:6px auto 4px;display:flex;align-items:center;justify-content:center}
+.cheer .ring{position:absolute;inset:0;border-radius:50%;border:3px solid #ff5a66;opacity:0;animation:cring 2.4s ease-out infinite}
+.cheer .ring.r2{animation-delay:1.2s}
+@keyframes cring{0%{transform:scale(.78);opacity:.7}100%{transform:scale(1.28);opacity:0}}
+#cheerBtn{position:relative;width:144px;height:144px;border-radius:50%;border:0;background:conic-gradient(from 210deg,#ff5a66,#d4202d 35%,#8f1119 70%,#ff5a66);padding:0;box-shadow:0 0 0 5px #070d22,0 0 0 8px var(--gold),0 10px 0 8px #0007,0 0 40px #ff5a6677;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#fff}
+#cheerBtn::after{content:'';position:absolute;inset:10px;border-radius:50%;border:2px dashed #ffffff88;pointer-events:none}
+#cheerBtn .cb1{font-size:46px;line-height:1;filter:drop-shadow(0 3px 0 #0006)}
+#cheerBtn .cb2{font-weight:900;font-size:21px;letter-spacing:1px;text-shadow:0 2px 0 #0007}
+#cheerBtn:active,#cheerBtn.tap{transform:scale(.92) translateY(5px);box-shadow:0 0 0 5px #070d22,0 0 0 8px var(--gold),0 3px 0 8px #0007,0 0 60px #ff5a66aa}
+.cheer .clbl{font-size:12px;letter-spacing:2px;font-weight:800;color:#aab2cf;margin-top:12px}
+.cheer .cn{font-size:56px;margin-top:2px;text-shadow:0 0 22px #c9a24b66}
+.cheer .cgoal{width:min(280px,86%);margin:10px auto 0}
+.cheer .cgb{height:10px;background:#ffffff1f;border-radius:6px;overflow:hidden}.cheer .cgb i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff5a66,var(--gold));border-radius:6px;transition:width .5s}
+.cheer .cgt{font-size:12px;color:#aab2cf;margin-top:6px;font-weight:700}
+@media(max-width:820px){
+ #cheerBtn{width:136px;height:136px}.cheer .cbwrap{width:164px;height:164px}.cheer .cn{font-size:50px}
+ .big span{font-size:14px}.big b{font-size:54px}
+ .note2{font-size:12px;line-height:1.5}
+ .hb{font-size:15px;grid-template-columns:92px 1fr 56px}.hb small{font-size:12px;line-height:1.25}.hb .p{font-size:20px}.hb .t{height:15px}
+ .gap span{font-size:12.5px}.gap b{font-size:27px}.gap div{padding:10px 11px}
+ .card .l{font-size:12px}.card .s{font-size:12.5px}.card .v{font-size:40px}
+ .fun .fs{font-size:12.5px}.fun .fl{font-size:12px}
+ .pt td,.pt th{font-size:14px}.mini .card .s{font-size:12px}
+ .lossrow .nmx{font-size:14px}.sec h2 b{font-size:14px}
+}
+#pg::before{content:'PAGE ';font-size:10px;opacity:.7;letter-spacing:1px}
+#pg{top:auto;bottom:10px;right:8px;font-size:12px;padding:4px 8px}
+#streaks .hb{grid-template-columns:1fr 56px;grid-template-areas:"l l" "t p";row-gap:5px;margin:12px 0}
+#streaks .hb>div:first-child{grid-area:l;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px}
+#streaks .hb>div:first-child small{display:inline}
+#streaks .hb .t{grid-area:t}#streaks .hb .p{grid-area:p}
+#streaks{display:block}
+.sec>.chart:has(#streaks){justify-content:flex-start;padding-top:20px}
+#streaks .hb{margin:20px 0}
+/* v7: 섹션 번호 눈에 띄게 */
+.sec h2 span{background:linear-gradient(135deg,#ff3b4a,#c4121f);color:#fff;font-size:22px;font-weight:900;padding:6px 13px 5px;border-radius:6px;box-shadow:0 3px 0 #0a1330,0 0 0 2px #fff,0 0 0 4px #c9a24b;margin-right:6px;letter-spacing:0;text-shadow:0 2px 0 #0004;animation:nbpop 2.8s ease-in-out infinite}
+.sec h2 span::before{content:'NO.';font-size:11px;font-weight:800;opacity:.9;margin-right:5px;letter-spacing:1px}
+.sec h2 b{font-size:17px;font-weight:900}
+@keyframes nbpop{0%,88%,100%{transform:scale(1)}94%{transform:scale(1.08)}}
+/* v8: 번호 = 1번 시안(외곽선 큰 숫자) */
+.sec h2{display:flex;align-items:center;gap:12px;border-top:3px solid #0a1330;padding-top:6px}
+.sec h2 span,.sec h2 span::before{all:unset}
+.sec h2 span{display:inline-block;font-family:Impact,'Arial Narrow','Oswald',sans-serif;font-size:60px;line-height:1;color:transparent;-webkit-text-stroke:2px #0a1330;font-weight:400;letter-spacing:0;animation:none;flex:none}
+.sec h2 span::before{content:none}
+.sec h2 b{font-size:17px;font-weight:900;color:#0a1330}
+.sec h2{padding-top:4px;gap:10px}.sec h2 span{font-size:44px;-webkit-text-stroke:1.6px #0a1330}.sec h2 b{font-size:16px;letter-spacing:0;line-height:1.2}
+.sec h2 span{line-height:.86;font-size:42px}.sec h2{padding-top:3px}
+.cheer .cbwrap{margin:0 auto}.cheer .clbl{margin-top:6px}.cheer .cgoal{margin-top:6px}
+.sec h2{padding-top:12px}.sec h2 span{line-height:1;padding-top:4px}
+@media(min-width:821px){.sec h2{padding-top:18px;padding-bottom:6px}.sec h2 span{font-size:56px;padding-top:6px}.sec h2 b{font-size:20px}}
+@media(max-width:820px){.sec h2{padding-top:8px}.sec h2 span{padding-top:1px;font-size:40px}}
+.poster .in{padding-top:48px!important}.poster .glow{background:linear-gradient(180deg,transparent 0,#070d22 90%)}
+</style></head><body>
+<div id="pg"></div>
+<div class="top"><b>CHEER UP! <i>/</i> 안세영 화이팅</b><div class="lang"><button id="bko">한국어</button><button id="ben">ENGLISH</button></div></div>
+
+<section class="poster">
+  <div class="bg"></div><div class="stripe"></div><div class="glow"></div>
+  <div class="in">
+    <div>
+      <div class="kick" data-k="안세영 화이팅! · 아직 끝나지 않았다" data-e="CHEER UP, AN SE-YOUNG! · NOT OVER YET">안세영 화이팅!</div>
+      <div class="livepill"><i></i><span data-k="LIVE · 연승 진행 중" data-e="LIVE · STREAK ALIVE">LIVE</span></div>
+    </div>
+    <div>
+      <div class="num56"><b id="streak">0</b></div>
+      <div class="wl"><span data-k="연승" data-e="STRAIGHT">연승</span> <em>·</em> <span data-k="무패 행진" data-e="WINS">무패 행진</span></div>
+      <div class="nm"><span data-k="AN SE-YOUNG" data-e="AN SE-YOUNG">AN SE-YOUNG</span><small data-k="안 세 영" data-e="SOUTH KOREA">안 세 영</small></div>
+      <div class="clk"><div class="lb" data-k="3월 8일 전영오픈 결승 이후, 지지 않은 시간" data-e="UNBEATEN SINCE THE ALL ENGLAND FINAL, MARCH 8"></div>
+        <div class="t"><div><b class="odo" id="cd"></b><i data-k="일" data-e="DAYS">일</i></div><div><b class="odo" id="ch"></b><i data-k="시간" data-e="HRS">시간</i></div><div><b class="odo" id="cm"></b><i data-k="분" data-e="MIN">분</i></div><div><b class="odo" id="cs"></b><i data-k="초" data-e="SEC">초</i></div><div><span class="cc" id="cc">00</span><i>1/100</i></div></div>
+        <div class="sweep"><i id="sw"></i></div></div>
+    </div>
+  </div>
+  
+</section>
+
+<main>
+<div class="sec"><h2><span>01</span><b data-k="올해의 숫자" data-e="2026 IN NUMBERS">올해의 숫자</b></h2>
+<div class="cards">
+  <div class="card hl"><div class="l" data-k="시즌 전적" data-e="SEASON RECORD">시즌 전적</div><div class="v"><span class="cu" data-to="72">0</span><small>- 1</small></div><div class="s" data-k="73경기 72승 1패" data-e="72 wins, 1 loss in 73">73경기 72승 1패</div></div>
+  <div class="card"><div class="l" data-k="승률" data-e="WIN RATE">승률</div><div class="v"><span class="cu" data-to="98.6" data-dec="1">0</span><small>%</small></div><div class="s" data-k="남녀 단식 역대 최고 수준" data-e="Record level in singles">남녀 단식 역대 최고 수준</div></div>
+  <div class="card"><div class="l" data-k="시즌 우승" data-e="TITLES">시즌 우승</div><div class="v"><span class="cu" data-to="11">0</span><small data-k="→ 12 도전" data-e="→ going for 12">→ 12 도전</small></div><div class="s" data-k="2년 연속 11승은 사상 최초" data-e="Two straight seasons of 11, a first">2년 연속 11승은 사상 최초</div></div>
+  <div class="card"><div class="l" data-k="BWF 올해의 선수" data-e="BWF PLAYER OF THE YEAR">BWF 올해의 선수</div><div class="v"><span class="cu" data-to="4">0</span><small data-k="연속" data-e="in a row">연속</small></div><div class="s" data-k="12/7 수상, 배드민턴 사상 첫 4연패" data-e="Dec 7, the first 4-peat in badminton">12/7 수상, 사상 첫 4연패</div></div>
+</div>
+<div class="fun cheer grow"><div class="fl" data-k="응원 버튼 · 눌러서 기운 보내기" data-e="CHEER BUTTON · TAP TO SEND ENERGY">응원</div><div class="cbwrap"><i class="ring r1"></i><i class="ring r2"></i><button id="cheerBtn" aria-label="cheer"><span class="cb1">🏸</span><span class="cb2" data-k="화이팅!" data-e="CHEER UP!">화이팅!</span></button></div><div class="clbl" data-k="모두가 보낸 응원" data-e="CHEERS FROM EVERYONE">모두가 보낸 응원</div><div class="cn" id="cheerN">0</div><div class="cgoal"><div class="cgb"><i id="cgi"></i></div><div class="cgt" id="cgt"></div></div><div class="fs" data-k="모두가 보낸 응원 합계예요. 누를 때마다 숫자만 +1 더해져요. 이름·기기 정보는 저장하지 않아요." data-e="Total cheers from everyone. Each tap just adds +1. No name or device info is stored."></div><div class="fs" id="cheerMine" style="margin-top:4px;opacity:.8"></div></div></div>
+
+<div class="sec"><h2><span>02</span><b data-k="신기록까지 가는 길" data-e="THE ROAD TO THE RECORD">신기록까지 가는 길</b></h2>
+<div class="big"><b id="b02">4</b><span id="b02t"></span></div>
+<div class="road">
+  <div class="dots" id="dots"></div>
+  <div class="bar"><div id="bar"></div></div>
+  <div class="leg"><span><b style="background:var(--navy)"></b><i data-k="승리" data-e="WIN" style="font-style:normal">승리</i></span><span><b style="background:var(--red)"></b><i data-k="지금 여기" data-e="NOW" style="font-style:normal">지금 여기</i></span><span><b style="outline:2px solid var(--gold);background:#e4dfd2"></b><i data-k="59 = 수산티 기록 타이" data-e="59 = ties Susi Susanti" style="font-style:normal">59</i></span><span><b style="border:2px dashed var(--red);background:#fff"></b><i data-k="60 = 새 역사" data-e="60 = NEW RECORD" style="font-style:normal">60</i></span></div>
+  <p class="roadtxt" id="roadtxt"></p>
+</div></div>
+
+<div class="sec"><h2><span>03</span><b data-k="다음 경기" data-e="NEXT MATCH">다음 경기</b></h2>
+<div class="next">
+  <div class="cd"><div class="l" data-k="월드투어 파이널스 B조 · vs 미야자키 도모카(일본)<br>12/10 10:30 (한국시간, 중계 시작 기준)" data-e="WORLD TOUR FINALS, GROUP B · vs TOMOKA MIYAZAKI (JPN)<br>DEC 10, 10:30 KST (BROADCAST START)"></div><div class="v" id="nm">--</div><div class="s" data-k="일정은 바뀔 수 있어요" data-e="Schedule may change"></div></div>
+  <ul class="sched">
+    <li class="done"><span data-k="12/9 인타논(태국)" data-e="Dec 9 vs Intanon (THA)">12/9 인타논</span><b>21-17 21-12 ✔</b></li>
+    <li class="now"><span data-k="12/10 미야자키(일본)" data-e="Dec 10 vs Miyazaki (JPN)">12/10 미야자키</span><span class="tag" data-k="다음" data-e="NEXT">다음</span></li>
+    <li><span data-k="12/11 왕즈이(중국)" data-e="Dec 11 vs Wang Zhiyi (CHN)">12/11 왕즈이</span><span class="tag" data-k="시간 미정" data-e="TBA">시간 미정</span></li>
+    <li><span data-k="12/12 준결승" data-e="Dec 12 Semi-final">12/12 준결승</span><span class="tag">59?</span></li>
+    <li><span data-k="12/13 결승" data-e="Dec 13 Final">12/13 결승</span><span class="tag">60?</span></li>
+  </ul>
+</div>
+<div class="fun grow"><div class="fl" data-k="미야자키전 스코어 예측" data-e="PREDICT THE MIYAZAKI MATCH">예측</div><div class="pred"><button class="go" id="p20" data-k="2-0 완승" data-e="2-0 STRAIGHT">2-0</button><button class="go" id="p21" data-k="2-1 접전" data-e="2-1 THRILLER">2-1</button></div><div class="fs predr" id="predr" data-k="하나를 눌러 보세요. 올해 경기 기록으로 어느 쪽이 더 흔했는지 알려줘요." data-e="Pick one to see which result was more common this year."></div></div></div>
+
+<div class="sec"><h2><span>04</span><b data-k="넘어서는 기록들" data-e="RECORDS IN SIGHT">넘어서는 기록들</b></h2>
+<div class="rec">
+  <div class="card"><div class="l" data-k="단식 최다 연승 · 수산티(1993~94)" data-e="SINGLES STREAK · SUSI SUSANTI (1993-94)">단식 최다 연승</div><div class="v">59</div><div class="s" data-k="안세영 현재 56, 3경기 남음" data-e="An: 56 now, 3 to tie">안세영 현재 56, 3경기 남음</div></div>
+  <div class="card"><div class="l" data-k="단일 시즌 최다 우승" data-e="TITLES IN ONE SEASON">단일 시즌 최다 우승</div><div class="v">11<small>→</small>12</div><div class="s" data-k="모모타(2019)·안세영(2025) 11승, 이번 대회 우승 시 12승" data-e="Momota (2019) and An (2025) 11. A win here makes 12">모모타(2019)·안세영(2025) 11승</div></div>
+  <div class="card"><div class="l" data-k="전체 최장 연승 · 게페이·구쥔(복식)" data-e="LONGEST OF ALL · GE FEI / GU JUN (DOUBLES)">전체 최장 연승(복식)</div><div class="v">77</div><div class="s" data-k="26년 전 기록" data-e="Set 26 years ago">26년 전 기록</div></div>
+  <div class="card hl"><div class="l" data-k="3게임까지 간 경기 연승 · 한국아이닷컴 12/5" data-e="THREE-GAME MATCH STREAK · HANKOOK ICT DEC 5">3게임 접전 연승</div><div class="v">22</div><div class="s" data-k="접전에서도 안 졌어요 (이소희-백하나 21연승 넘음)" data-e="Even the close ones. Passed Lee/Baek's 21">접전에서도 안 졌어요</div></div>
+</div>
+<div class="fun grow" style="text-align:center"><div class="fl" data-k="59까지 남은 길" data-e="THE LAST STEPS TO 59">59까지</div><div class="big" style="justify-content:center"><b id="b04" style="color:var(--gold)">3</b><span id="b04t" style="color:#fff;flex:none"></span></div></div></div>
+
+<div class="sec"><h2><span>05</span><b data-k="라이벌 상대 전적" data-e="VS THE RIVALS">라이벌 상대 전적</b></h2>
+<div class="cards">
+  <div class="card"><div class="l" data-k="야마구치 아카네 (일본)" data-e="AKANE YAMAGUCHI (JPN)">야마구치</div><div class="v">11<small data-k="연승" data-e="straight">연승</small></div></div>
+  <div class="card"><div class="l" data-k="왕즈이 (중국)" data-e="WANG ZHIYI (CHN)">왕즈이</div><div class="v">12<small>/ 13</small></div><div class="s" data-k="최근 13번 중 12승 (전영오픈 제외)" data-e="12 of last 13 (excl. All England)"></div></div>
+  <div class="card"><div class="l" data-k="천위페이 (중국)" data-e="CHEN YUFEI (CHN)">천위페이</div><div class="v">5<small data-k="연승" data-e="straight">연승</small></div></div>
+  <div class="card hl"><div class="l" data-k="올해 유일한 패배" data-e="THE ONLY LOSS">올해 유일한 패배</div><div class="v" style="font-size:30px">3/8 vs WANG</div><div class="s" data-k="전영오픈 결승 15-21 19-21" data-e="All England final 15-21 19-21">전영오픈 결승 15-21 19-21</div></div>
+</div>
+<div class="fun grow"><div class="fl" id="lossT"></div><div id="loss"></div><div class="fs" id="lossN"></div></div></div>
+
+<div class="sec" id="gamesec"><h2><span>++</span><b data-k="미니게임 · 56에서 멈춰라" data-e="MINI GAME · STOP AT 56">미니게임</b></h2>
+<div class="quiz" id="game" style="flex:1"></div></div>
+
+<div class="sec"><h2><span>06</span><b data-k="어떻게 자라왔나 · 연도별 승률" data-e="HOW SHE GREW · WIN RATE BY YEAR">어떻게 자라왔나</b></h2>
+<div class="big"><b id="b06">+12.9%p</b><span id="b06t"></span></div>
+<div class="chart"><div id="yr"></div><div class="yrl" id="yrl" hidden></div><p class="note2" id="yrnote"></p></div>
+<div class="fun"><div class="fl" data-k="패배 1번당 몇 번 이겼나" data-e="WINS FOR EVERY LOSS"></div><div class="gap" style="margin-top:0;border-color:#ffffff55" id="wpl"></div></div></div>
+
+<div class="sec"><h2><span>07</span><b data-k="다른 선수와의 격차 · 2026 승률" data-e="THE GAP · 2026 WIN RATE">다른 선수와의 격차</b></h2>
+<div class="big"><b id="b07">+15.9%p</b><span id="b07t"></span></div>
+<div class="chart"><div id="peers"></div><div class="gap" id="gap"></div><p class="note2" id="peernote"></p></div></div>
+
+<div class="sec"><h2><span>08</span><b data-k="연승 기록 비교" data-e="STREAKS COMPARED">연승 기록 비교</b></h2>
+<div class="big"><b id="b08">275</b><span id="b08t"></span></div>
+<div class="chart"><div id="streaks"></div></div>
+</div>
+
+<div class="sec"><h2><span>09</span><b data-k="올해의 선수 역대 수상자 · 나이 비교" data-e="PLAYER OF THE YEAR · BY AGE">올해의 선수 역대 수상자</b></h2>
+<div class="big"><b id="b09">21</b><span id="b09t"></span></div>
+<table class="pt" id="poty"></table><p class="note2" id="potynote"></p></div>
+
+<div class="sec" id="after" hidden><h2><span>++</span><b data-k="연승이 끝난 뒤에도, 기록은 계속돼요" data-e="THE RECORD GOES ON">연승이 끝난 뒤에도</b></h2>
+<div class="big"><b id="bA">56</b><span id="bAt"></span></div>
+<div class="chart"><div class="gap" id="afterTop"></div><div class="mini" id="miniA"></div><p class="note2" id="afterNote"></p></div></div>
+
+<div class="sec" id="l100"><h2><span>++</span><b data-k="최근 경기 흐름 · 쌓이는 기록" data-e="RECENT FORM · BUILDING UP">최근 경기 흐름</b></h2>
+<div class="big"><b id="b10">98.4%</b><span id="b10t"></span></div>
+<div class="chart"><div class="dd" id="dd"></div><div class="gap" id="l100gap"></div><div class="mini" id="mini"></div><p class="note2" id="l100note"></p></div></div>
+
+<div class="sec" id="l25sec"><h2><span>++</span><b data-k="선수별 최근 25경기 승률" data-e="LAST 25 MATCHES, EACH PLAYER">선수별 최근 25경기</b></h2>
+<div class="big"><b id="b11">25/25</b><span id="b11t"></span></div>
+<div class="chart"><div id="l25"></div><div class="gap" id="l25gap"></div><p class="note2" id="l25note"></p></div></div>
+
+<div class="sec" id="agesec"><h2><span>++</span><b data-k="같은 나이(만 24세)일 때 · 시즌 승률" data-e="AT THE SAME AGE (24) · SEASON WIN RATE">같은 나이일 때</b></h2>
+<div class="big"><b id="ageBig">98.4%</b><span id="ageBigT"></span></div>
+<div class="chart"><div id="ageBars"></div><div class="gap" id="ageGap"></div><p class="note2" id="ageNote"></p></div></div>
+
+<div class="sec" id="age2sec"><h2><span>++</span><b data-k="18~24세 7시즌 · 승수 합계" data-e="AGES 18-24 · TOTAL WINS">18~24세 승수</b></h2>
+<div class="big"><b id="age2Big">336</b><span id="age2BigT"></span></div>
+<div class="chart"><div id="age2Bars"></div><div class="gap" id="age2Gap"></div><p class="note2" id="age2Note"></p></div></div>
+
+<div class="sec" id="bestsec"><h2><span>++</span><b data-k="한 시즌 최다 승 · 선수별 최고의 해" data-e="BEST SEASON · MOST WINS">최고의 해</b></h2>
+<div class="big"><b id="bestBig">73</b><span id="bestBigT"></span></div>
+<div class="chart"><div id="bestBars"></div><div class="gap" id="bestGap"></div><p class="note2" id="bestNote"></p></div></div>
+
+<div class="sec" id="combsec"><h2><span>++</span><b data-k="1게임을 내주고도 뒤집는 힘" data-e="COMEBACK POWER · AFTER LOSING GAME 1">뒤집는 힘</b></h2>
+<div class="big"><b id="combBig">83%</b><span id="combBigT"></span></div>
+<div class="chart"><div id="combBars"></div><div class="gap" id="combGap"></div><p class="note2" id="combNote"></p></div></div>
+
+<div class="sec" id="p100sec"><h2><span>++</span><b data-k="선수별 최근 100경기 승률 (추정)" data-e="LAST 100 MATCHES, EACH PLAYER (ESTIMATE)">선수별 최근 100경기</b></h2>
+<div class="big"><b id="p100Big">97%</b><span id="p100BigT"></span></div>
+<div class="chart"><div id="p100Bars"></div><div class="gap" id="p100Gap"></div><p class="note2" id="p100Note"></p></div></div>
+
+<div class="sec" id="legsec"><h2><span>++</span><b data-k="역사상 최고 시즌과 비교" data-e="VS THE GREATEST SEASONS EVER">역사상 최고 시즌과 비교</b></h2>
+<div class="big"><b id="legBig">11</b><span id="legBigT"></span></div>
+<div class="chart"><div id="legBars"></div><div class="gap" id="legGap"></div><p class="note2" id="legNote"></p></div></div>
+
+<div class="sec"><h2><span>10</span><b data-k="영상으로 보는 순간들" data-e="WATCH THE MOMENTS">영상으로 보는 순간들</b></h2>
+<div class="stage" style="margin-top:18px"><div class="ratio"><iframe id="yt" src="https://www.youtube-nocookie.com/embed/tGTCaUf-LN4?rel=0&modestbranding=1" title="An Se-young highlights" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="cap"><span id="ytcap"></span><em id="ytsrc"></em></div></div>
+<div class="pick" id="pick"></div></div>
+
+<div class="foot" id="foot"></div>
+</main>
+<script>
+let KST_START=new Date('2026-03-09T00:00:00+09:00'),ENDED=null;
+const NEXT=new Date('2026-12-10T10:30:00+09:00');
+let STREAK=56;const GOAL=60;
+const VID=[['tGTCaUf-LN4','파리 올림픽 결승','Paris Olympic final','Olympic Games'],['r7YVDAXAIL4','올림픽 금메달 대결','Olympic gold match','Olympic Games'],['-TTZPmvK918','2025 파이널스 결승','2025 Finals final','BWF TV'],['99riPBazzfk','2026 세계선수권','2026 Worlds','BWF TV'],['PIayERe9hTo','2023 세계선수권','2023 Worlds','BWF TV']];
+let lang=(new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang')||(navigator.language||'ko').slice(0,2));lang=lang==='en'?'en':'ko';
+let cur=0;const $=id=>document.getElementById(id);
+function setVid(i,play){cur=i;const v=VID[i];if(play)$('yt').src='https://www.youtube-nocookie.com/embed/'+v[0]+'?rel=0&modestbranding=1&autoplay=1&mute=1';$('ytcap').textContent=lang==='en'?v[2]:v[1];$('ytsrc').textContent=(lang==='en'?'OFFICIAL VIDEO · ':'공식 영상 · ')+v[3];document.querySelectorAll('#pick button').forEach((b,j)=>{b.classList.toggle('on',j===i);b.textContent='▶ '+(lang==='en'?VID[j][2]:VID[j][1])})}
+function applyLang(){document.documentElement.lang=lang;document.querySelectorAll('[data-k]').forEach(e=>{e.innerHTML=lang==='en'?e.dataset.e:e.dataset.k});$('bko').classList.toggle('on',lang==='ko');$('ben').classList.toggle('on',lang==='en');localStorage.setItem('lang',lang);setVid(cur,false);
+ $('roadtxt').textContent=lang==='en'?`Susi Susanti's 59 is ${59-STREAK} wins away. A new record (60) needs ${GOAL-STREAK} more.`:`수산티 59연승까지 ${59-STREAK}경기, 새 기록(60연승)까지 ${GOAL-STREAK}경기 남았어요.`;
+ $('foot').textContent=lang==='en'?'Unofficial fan site, not affiliated with An Se-young, her team, the BWF or the IOC. Figures as of Dec 9, 2026 (BWF, Yonhap, STARNEWS, Chosun). Streak counts follow BWF match records; other sources count differently (e.g. World Tour only). The timer starts from Mar 9, 2026 (KST), an approximation.':'비공식 팬 사이트이며 안세영 선수, 소속팀, BWF, IOC와 관련이 없어요. 2026-12-09 기준(BWF·연합뉴스·스타뉴스·조선일보). 연승은 BWF 경기 기록 기준이고, 월드투어만 세는 곳 등 집계 기준에 따라 다르게 나올 수 있어요. 시계는 2026-03-09(한국시간) 기준의 근사값이에요.';}
+$('bko').onclick=()=>{lang='ko';applyLang()};$('ben').onclick=()=>{lang='en';applyLang()};
+VID.forEach((v,i)=>{const b=document.createElement('button');b.onclick=()=>setVid(i,true);$('pick').append(b)});
+const dots=$('dots');for(let i=1;i<=GOAL;i++){const e=document.createElement('i');if(i<STREAK)e.className='w';else if(i===STREAK)e.className='last';if(i===59)e.classList.add('m59');if(i===60)e.classList.add('m60');dots.append(e)}
+setTimeout(()=>$('bar').style.width=(STREAK/GOAL*100)+'%',300);
+function countUp(el,to,dec,ms){const t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/ms);const v=to*(1-Math.pow(1-p,3));el.textContent=dec?v.toFixed(dec):Math.round(v);if(p<1)requestAnimationFrame(f)})(t0)}
+countUp($('streak'),STREAK,0,1500);document.querySelectorAll('.cu').forEach(e=>countUp(e,+e.dataset.to,+(e.dataset.dec||0),1400));
+const p2=n=>String(n).padStart(2,'0');
+function setOdo(el,str){let ds=el.querySelectorAll('.d');if(ds.length!==str.length){el.innerHTML='';for(let i=0;i<str.length;i++){const d=document.createElement('span');d.className='d';d.innerHTML='<span>'+[0,1,2,3,4,5,6,7,8,9].map(n=>'<em>'+n+'</em>').join('')+'</span>';el.append(d)}ds=el.querySelectorAll('.d');ds.forEach(d=>d.dataset.v='')}
+ ds.forEach((d,i)=>{const v=str[i];if(d.dataset.v!==v){const first=d.dataset.v==='';d.dataset.v=v;d.firstChild.style.transform='translateY(-'+v+'em)';if(!first){d.classList.add('mv','hot');setTimeout(()=>d.classList.remove('mv'),260);setTimeout(()=>d.classList.remove('hot'),700)}else{d.firstChild.style.transition='none';requestAnimationFrame(()=>d.firstChild.style.transition='')}}})}
+let lastSec=-1;
+function frame(){const now=new Date();const ms=((ENDED||now)-KST_START);const cs=Math.floor(ms/10)%100;$('cc').textContent=p2(cs);$('sw').style.transform='scaleX('+((ms%1000)/1000)+')';requestAnimationFrame(frame)}
+function tick(){const now=new Date();let s=Math.floor(((ENDED||now)-KST_START)/1000);setOdo($('cd'),String(Math.floor(s/86400)));setOdo($('ch'),p2(Math.floor(s%86400/3600)));setOdo($('cm'),p2(Math.floor(s%3600/60)));setOdo($('cs'),p2(s%60));if(s!==lastSec){lastSec=s;const n=document.querySelector('.num56');n.classList.remove('beat');void n.offsetWidth;n.classList.add('beat')}
+ let r=Math.floor((NEXT-now)/1000);if(r>0){$('nm').textContent=`${Math.floor(r/86400)}${lang==='en'?'D ':'일 '}${p2(Math.floor(r%86400/3600))}:${p2(Math.floor(r%3600/60))}:${p2(r%60)}`}else{$('nm').textContent=lang==='en'?'MATCH TIME':'경기 시간'}}
+let DATA=null;
+function parseDay(s){const m=s.match(/(\d{1,2}) (\w+) (\d{4})/);return m?new Date(m[1]+' '+m[2]+' '+m[3]+' 12:00 UTC'):null}
+function renderData(){if(!DATA)return;const L=lang==='en',D=DATA;
+ const demo=new URLSearchParams(location.search).get('demo')==='ended';
+ if(D.streak){STREAK=D.streak.n;KST_START=new Date(D.streak.since);const ended=D.streak.live===false||demo;ENDED=ended?new Date(D.streak.endedAt||'2026-12-12T18:00:00+09:00'):null;
+  $('streak').textContent=STREAK;$('after').hidden=!ended;
+  document.querySelector('.livepill span').innerHTML=ended?(L?'STREAK ENDED':'연승 종료 · 기록은 남았다'):(L?'LIVE \u00b7 STREAK ALIVE':'LIVE \u00b7 연승 진행 중');document.querySelector('.livepill').classList.toggle('off',ended);document.querySelector('.kick').innerHTML=ended?(L?'CHEER UP, AN SE-YOUNG! · 2026 FINAL STREAK':'안세영 화이팅! · 2026 최종 연승 기록'):(L?'CHEER UP, AN SE-YOUNG! · NOT OVER YET':'안세영 화이팅! · 아직 끝나지 않았다');
+  if(ended){const days=Math.floor((ENDED-KST_START)/86400000);const s2=D.seasons.slice(-2),w2=s2[0].w+s2[1].w,l2=s2[0].l+s2[1].l;
+   $('afterTop').innerHTML='<div><b>'+STREAK+(L?' WINS':'연승')+'</b><span>'+(L?'Final streak, '+days+' days':'최종 연승, '+days+'일 동안')+'</span></div><div><b>'+(w2/(w2+l2)*100).toFixed(1)+'%</b><span>'+(L?'Last 2 seasons: '+w2+'W '+l2+'L':'최근 2시즌 '+w2+'승 '+l2+'패')+'</span></div>';
+   $('afterNote').textContent=L?'A streak ends, but the numbers below keep going. The next streak starts from 0.':'연승은 끝나도 아래 기록은 계속 쌓여요. 다음 연승은 다시 0부터 시작해요.';}}
+ if(D.matches){const SQ=seq100(),M=SQ.slice().reverse().map(r=>({r})),n=SQ.length,w=SQ.filter(r=>r==='W').length;
+  $('dd').innerHTML=M.slice().reverse().map(m=>'<i class="'+(m.r==='L'?'l':'')+'"></i>').join('')+Array(Math.max(0,100-n)).fill('<i class="e"></i>').join('');
+  $('l100gap').innerHTML='<div><b>'+(w/n*100).toFixed(1)+'%</b><span>'+(L?'Last '+n+' matches ('+w+'W '+(n-w)+'L)':'최근 '+n+'경기 '+w+'승 '+(n-w)+'패')+'</span></div><div><b>'+n+' / 100</b><span>'+(L?(n>=100?'Full 100 reached':'Counting toward 100 matches'):(n>=100?'100경기 완성':'100경기까지 쌓는 중'))+'</span></div>';
+  const P=D.peersLast25;if(P){const mx=100;const g25=P.rows[0].w-P.rows[1].w,av=P.rows.slice(1).reduce((s,p)=>s+p.w,0)/(P.rows.length-1);$('l25gap').innerHTML='<div><b>'+g25+(L?' wins':'승')+'</b><span>'+(L?'More than #2 ('+P.rows[1].en+') over the last '+P.n:'최근 '+P.n+'경기, 2위('+P.rows[1].ko+')보다 더')+'</span></div><div><b>'+(P.rows[0].w-av).toFixed(1)+(L?' wins':'승')+'</b><span>'+(L?'More than the average of the other '+(P.rows.length-1):'나머지 '+(P.rows.length-1)+'명 평균보다 더')+'</span></div>';$('l25note').textContent=L?'Each player\'s latest '+P.n+' singles matches, walkovers excluded (badmintonpeople.com, '+D.updated+').':'선수마다 가장 최근 단식 '+P.n+'경기예요. 워크오버는 뺐어요(badmintonpeople.com, '+D.updated+' 기준).';$('l25').innerHTML=P.rows.map((p,i)=>'<div class="hb'+(i===0?' an':'')+'"><div>'+(L?p.en:p.ko)+'<small>'+p.w+(L?'W ':'승 ')+(P.n-p.w)+(L?'L':'패')+'</small></div><div class="t"><i style="width:'+(p.w/P.n*100)+'%"></i></div><div class="p">'+(p.w/P.n*100).toFixed(0)+'%</div></div>').join('');}
+  $('l100note').textContent=L?'Last 100 matches = this season\'s 73 (72W 1L) + the last 27 of 2025 (1 loss: Korea Open final, Sep 28, 2025). Each square is one match, oldest to newest, red = loss. 10 of this season\'s wins have no logged date, so the red square positions are approximate. Walkovers excluded. It updates as new matches are added.':'최근 100경기 = 올해 73경기(72승 1패) + 2025년 마지막 27경기(1패, 2025년 9월 28일 코리아오픈 결승). 네모 한 칸이 한 경기이고 오래된 경기부터 순서예요. 빨강은 패배예요. 올해 승리 10경기는 날짜 기록이 없어서 빨간 칸 위치는 대략이에요. 워크오버는 뺐어요. 새 경기가 생기면 자동으로 최근 100경기가 갱신돼요.';}
+ document.querySelector('.livepill+*,.x')&&0;
+ $('yr').innerHTML=D.seasons.map((s,i)=>{const p=s.w/(s.w+s.l)*100;return '<div class="hb'+(i===D.seasons.length-1?' an':'')+'"><div>'+s.y+'<small>'+s.w+(L?'W ':'승 ')+s.l+(L?'L':'패')+'</small></div><div class="t"><i data-w="'+((p-50)/50*100)+'"></i></div><div class="p">'+p.toFixed(1)+'%</div></div>'}).join('');
+ setTimeout(()=>document.querySelectorAll('#yr .t i').forEach(b=>b.style.width=b.dataset.w+'%'),200);
+ const f=D.seasons[0],a=D.seasons[D.seasons.length-1];const rf=f.w/(f.w+f.l)*100,ra=a.w/(a.w+a.l)*100;
+ $('yrnote').textContent=L?`From ${rf.toFixed(0)}% in ${f.y} to ${ra.toFixed(1)}% in ${a.y}. Bars start at 50%. 2018-2025 from badmintonpeople.com, ${a.y} from BWF reports (as of ${D.updated}).`:`${f.y}년 ${rf.toFixed(0)}%에서 ${a.y}년 ${ra.toFixed(1)}%까지. 막대는 50%부터 시작해요. 2018~2025년은 badmintonpeople.com, ${a.y}년은 BWF 보도 기준(${D.updated} 기준)이에요.`;
+ $('peers').innerHTML=D.peers.map((p,i)=>'<div class="hb'+(i===0?' an':'')+'"><div>'+(L?p.en:p.ko)+'<small>'+p.w+(L?'W ':'승 ')+p.l+(L?'L':'패')+'</small></div><div class="t"><i data-w="'+p.rate+'"></i></div><div class="p">'+p.rate.toFixed(1)+'%</div></div>').join('');
+ setTimeout(()=>document.querySelectorAll('.hb .t i').forEach(i=>i.style.width=i.dataset.w+'%'),200);
+ const g=D.peers[0].rate-D.peers[1].rate,avg=D.peers.slice(1).reduce((s,p)=>s+p.rate,0)/(D.peers.length-1);
+ $('gap').innerHTML='<div><b>'+g.toFixed(1)+'%p</b><span>'+(L?'Gap to #2 ('+D.peers[1].en+')':'2위('+D.peers[1].ko+')와의 격차')+'</span></div><div><b>'+(D.peers[0].rate-avg).toFixed(1)+'%p</b><span>'+(L?'Gap to the average of the other '+(D.peers.length-1):'나머지 '+(D.peers.length-1)+'명 평균과의 격차')+'</span></div>';
+ $('peernote').textContent=(L?'Singles matches of the top players only, excluding walkovers. Source/date: ':'톱 선수 8명의 단식 경기, 워크오버 제외. 출처·기준: ')+D.peersAsOf;
+ const mx=Math.max(...D.streaks.map(s=>s.n));
+ $('streaks').innerHTML=D.streaks.map(s=>'<div class="hb'+(s.live?' an':'')+'"><div>'+(L?s.en:s.ko)+'<small>'+(L?s.note_en:s.note_ko)+'</small></div><div class="t"><i data-w="'+(s.n/mx*100)+'"></i></div><div class="p">'+s.n+'</div></div>').join('');
+ setTimeout(()=>document.querySelectorAll('#streaks .t i').forEach(i=>i.style.width=i.dataset.w+'%'),200);
+ $('poty').innerHTML='<tr><th>'+(L?'YEAR':'년도')+'</th><th>'+(L?'WINNER':'수상자')+'</th><th>'+(L?'AGE':'수상 당시 나이')+'</th></tr>'+D.poty.map(p=>'<tr'+(p.an?' class="an"':'')+'><td>'+p.y+'</td><td>'+(L?p.en:p.ko)+'</td><td class="age">'+p.age+'</td></tr>').join('');
+ $('potynote').textContent=L?'An has won it 4 years in a row since 2023 (BWF, Dec 7). Some other years are still being verified and are not listed yet. Ages are calculated from birth dates (Wikipedia) at the end of each year. Only winners with verified birth dates are listed.':'안세영은 2023년부터 4년 연속 수상이에요(BWF 12/7 발표). 다른 해 수상자 전체는 확인 중이라 아직 빠진 해가 있어요. 나이는 연말 기준, 위키피디아 생년월일로 계산했고 생년월일을 확인한 수상자만 넣었어요.';}
+function renum(){const pages=[document.querySelector('.poster'),...document.querySelectorAll('.sec:not([hidden])')];let k=0;document.querySelectorAll('.sec:not([hidden]) h2 span').forEach(s=>{k++;s.textContent=p2(k)});window._pages=pages;}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const i=(window._pages||[]).indexOf(e.target);if(i>=0)$('pg').innerHTML='<i>'+p2(i+1)+'</i> / '+p2(window._pages.length)}}),{threshold:.5});
+fetch('data.json').then(r=>r.json()).then(d=>{DATA=d;renderData();renum();(window._pages||[]).forEach(p=>io.observe(p))}).catch(e=>console.log('data.json',e));
+
+function cstats(D){const s={n:0,three:0,pf:0,pa:0,min:99,minD:'',odd:0};for(const m of D.matches){const g=m.s.split(', ').map(x=>x.split('-').map(Number));const own=g.filter(x=>x[0]>x[1]).length;if(m.r==='W'&&own<g.length-own){s.odd++;continue}if(m.r==='L')continue;s.n++;if(g.length===3)s.three++;let a=0;g.forEach(x=>{s.pf+=x[0];s.pa+=x[1];a+=x[1]});if(a<s.min){s.min=a;s.minD=m.d}}return s}
+function fx(x,y,em){const e=document.createElement('div');e.className='fx';e.textContent=em;e.style.left=x+'px';e.style.top=y+'px';e.style.setProperty('--dx',(Math.random()*120-60)+'px');e.style.setProperty('--rot',(Math.random()*80-40)+'deg');document.body.append(e);setTimeout(()=>e.remove(),1200)}
+
+/* 전체 응원 합계 (무료 공개 카운터 abacus, 숫자만 +1 저장) */
+const gcheer={total:null,pend:0,busy:false,base:'https://abacus.jasoncameron.dev',key:'anse-young-fan-2026/cheer'};
+function showCheer(){const t=gcheer.total;const tv=(t==null?cheerN:t);$('cheerN').textContent=tv.toLocaleString();{const ms=[100,300,1000,3000,10000,30000,100000],nx=ms.find(m=>m>tv)||ms[ms.length-1],pv0=[0,...ms].filter(m=>m<=tv).pop();$('cgi').style.width=Math.min(100,(tv-pv0)/(nx-pv0)*100)+'%';$('cgt').textContent=lang==='en'?'Next goal '+nx.toLocaleString()+' cheers':'다음 목표 '+nx.toLocaleString()+'번';}const mm=cheerMine||0;$('cheerMine').textContent=mm?(lang==='en'?'You sent '+mm:'내가 보낸 응원 '+mm+'회'):''}
+async function flushCheer(){if(gcheer.busy||!gcheer.pend)return;gcheer.busy=true;try{let n=Math.min(gcheer.pend,8);while(n-->0){const r=await fetch(gcheer.base+'/hit/'+gcheer.key);if(!r.ok)throw 0;const j=await r.json();gcheer.pend--;gcheer.total=Math.max(j.value,gcheer.total||0)}showCheer()}catch(e){}gcheer.busy=false}
+async function initGlobalCheer(){showCheer();try{const r=await fetch(gcheer.base+'/get/'+gcheer.key);const j=await r.json();gcheer.total=(j.value||0)+gcheer.pend;if(cheerMine===null){cheerMine=Math.min(cheerN,j.value||0);localStorage.setItem('cheerMine2',cheerMine)}showCheer()}catch(e){}setInterval(flushCheer,1500);document.addEventListener('visibilitychange',flushCheer)}
+function seq100(){const a=[];for(let i=0;i<27;i++)a.push(i===6?'L':'W');for(let i=0;i<10;i++)a.push('W');DATA.matches.slice().reverse().forEach(m=>a.push(m.r));return a.slice(-100)}
+let cheerN=+(localStorage.getItem('cheerN')||0),_init=false,cheerMine=localStorage.getItem('cheerMine2')===null?null:+localStorage.getItem('cheerMine2');
+
+function barRows(el,rows,max){el.innerHTML=rows.map(r=>'<div class="hb'+(r.an?' an':'')+'"><div>'+r.n+'<small>'+r.sub+'</small></div><div class="t"><i style="width:'+Math.max(2,r.v/max*100)+'%"></i></div><div class="p">'+r.t+'</div></div>').join('')}
+function renderExtra(){const D=DATA;if(!D||!D.players)return;const L=lang==='en',pl=D.players,nm=p=>L?p.en:p.ko,f1=x=>x.toFixed(1);
+const asOf=L?'badmintonpeople.com (walkovers excluded)':'badmintonpeople.com(워크오버 제외)';
+/* 1 만 24세 시즌 승률 */
+const a24=pl.map(p=>{const s=p.seasons.find(x=>x.age===24);return s?{p,s,r:s.w/(s.w+s.l)*100}:null}).filter(Boolean).sort((x,y)=>y.r-x.r);const an=a24.find(x=>x.p.id==='an'),ot=a24.filter(x=>x.p.id!=='an'),oavg=ot.reduce((s,x)=>s+x.r,0)/ot.length,top=ot[0];
+$('ageBig').textContent=f1(an.r)+'%';$('ageBigT').textContent=L?'Win rate in the season she turned 24 ('+an.s.y+'). Other '+ot.length+' stars at 24: avg '+f1(oavg)+'%':'만 24세 시즌('+an.s.y+') 승률이에요. 같은 나이 때 다른 '+ot.length+'명 평균은 '+f1(oavg)+'%예요';
+barRows($('ageBars'),a24.map(x=>({n:nm(x.p),sub:x.s.y+' · '+x.s.w+'-'+x.s.l,v:x.r,t:Math.round(x.r)+'%',an:x.p.id==='an'})),100);
+$('ageGap').innerHTML='<div><b>+'+f1(an.r-top.r)+(L?'pt':'%p')+'</b><span>'+(L?'Ahead of the best of the others ('+nm(top.p)+', '+top.s.y+')':'다른 선수 중 1위('+nm(top.p)+', '+top.s.y+'년)보다 더')+'</span></div><div><b>+'+f1(an.r-oavg)+(L?'pt':'%p')+'</b><span>'+(L?'Above the average of the other '+ot.length:'나머지 '+ot.length+'명 평균보다 더')+'</span></div>';
+$('ageNote').textContent=L?'Age = season year minus birth year. Each player\'s own 24-year-old season. Source: '+asOf+' (An: the 2026 season in progress).':'나이는 시즌 연도에서 태어난 해를 뺀 값이에요. 선수마다 본인이 만 24세였던 시즌을 비교했어요. 안세영은 올해(2026) 진행 중인 시즌이에요. 출처: '+asOf+'.';
+/* 2 18~24세 7시즌 승수 */
+const a2=pl.map(p=>{const ss=p.seasons.filter(x=>x.age>=18&&x.age<=24);const w=ss.reduce((s,x)=>s+x.w,0),l=ss.reduce((s,x)=>s+x.l,0);return{p,w,l,n:ss.length}}).sort((x,y)=>y.w-x.w);const an2=a2.find(x=>x.p.id==='an'),o2=a2.filter(x=>x.p.id!=='an'),oa2=o2.reduce((s,x)=>s+x.w,0)/o2.length;
+$('age2Big').textContent=an2.w;$('age2BigT').textContent=L?'wins from age 18 to 24 (7 seasons, '+f1(an2.w/(an2.w+an2.l)*100)+'%). Others avg '+Math.round(oa2):'만 18~24세 7시즌 동안 거둔 승수예요(승률 '+f1(an2.w/(an2.w+an2.l)*100)+'%). 다른 선수 평균은 '+Math.round(oa2)+'승이에요';
+barRows($('age2Bars'),a2.map(x=>({n:nm(x.p),sub:x.w+'-'+x.l+' · '+f1(x.w/(x.w+x.l)*100)+'%',v:x.w,t:x.w,an:x.p.id==='an'})),an2.w);
+$('age2Gap').innerHTML='<div><b>+'+(an2.w-o2[0].w)+(L?' wins':'승')+'</b><span>'+(L?'More than #2 ('+nm(o2[0].p)+')':'2위('+nm(o2[0].p)+')보다 더')+'</span></div><div><b>'+(an2.w/o2[0].w).toFixed(1)+(L?'x':'배')+'</b><span>'+(L?'Of #2\'s wins':'2위 승수의')+'</span></div>';
+$('age2Note').textContent=L?'Same ages (18-24) for everyone, 7 seasons each, no season left out. Source: '+asOf+'.':'모두 같은 나이(18~24세) 7시즌을 더했어요. 빠진 시즌은 없어요. 출처: '+asOf+'.';
+/* 3 한 시즌 최다 승 */
+const a3=pl.map(p=>{const b=p.seasons.slice().sort((x,y)=>y.w-x.w)[0];const br=p.seasons.filter(x=>x.w+x.l>=20).map(x=>({y:x.y,r:x.w/(x.w+x.l)*100})).sort((x,y)=>y.r-x.r)[0];return{p,b,br}}).sort((x,y)=>y.b.w-x.b.w);const an3=a3.find(x=>x.p.id==='an'),o3=a3.filter(x=>x.p.id!=='an'),obr=o3.slice().sort((x,y)=>y.br.r-x.br.r)[0];
+$('bestBig').textContent=an3.b.w;$('bestBigT').textContent=L?'wins in her best season ('+an3.b.y+', age '+an3.b.age+'). #2 best season: '+o3[0].b.w+' ('+nm(o3[0].p)+')':'한 시즌 최다 승이에요('+an3.b.y+'년, '+an3.b.age+'세). 다른 선수의 최고 시즌은 '+o3[0].b.w+'승('+nm(o3[0].p)+')이에요';
+barRows($('bestBars'),a3.map(x=>({n:nm(x.p),sub:x.b.y+(L?' · age ':'년 · ')+x.b.age+(L?'':'세'),v:x.b.w,t:x.b.w,an:x.p.id==='an'})),an3.b.w);
+const anr=an3.br;$('bestGap').innerHTML='<div><b>+'+(an3.b.w-o3[0].b.w)+(L?' wins':'승')+'</b><span>'+(L?'More than the best season of the others':'다른 선수 최고 시즌보다 더')+'</span></div><div><b>'+f1(anr.r)+'%</b><span>'+(L?'Best season rate ('+anr.y+'); others\' best: '+f1(obr.br.r)+'% ('+nm(obr.p)+', '+obr.br.y+')':'시즌 최고 승률('+anr.y+'년). 다른 선수 최고는 '+f1(obr.br.r)+'%('+nm(obr.p)+', '+obr.br.y+'년)')+'</span></div>';
+$('bestNote').textContent=L?'Each player\'s single best season by wins (20+ matches for the win-rate card). Source: '+asOf+'.':'선수마다 승수가 가장 많았던 한 시즌이에요. 승률 카드는 20경기 이상인 시즌만 봤어요. 출처: '+asOf+'.';
+/* 4 뒤집는 힘 */
+const K=D.kf&&D.kf.byYear;if(K){const ys=[2019,2021,2022,2023,2024,2025,2026].filter(y=>K[y]&&K[y].lose1);const r=y=>K[y].lose1.w/(K[y].lose1.w+K[y].lose1.l)*100;
+$('combBig').textContent=Math.round(r(2026))+'%';$('combBigT').textContent=L?'of matches won after losing game 1 in 2026 (5W 1L). It was '+Math.round(r(2021))+'% in 2021':'2026년, 1게임을 내주고도 뒤집은 비율이에요(5승 1패). 2021년에는 '+Math.round(r(2021))+'%였어요';
+barRows($('combBars'),ys.map(y=>({n:String(y),sub:K[y].lose1.w+'-'+K[y].lose1.l,v:r(y),t:Math.round(r(y))+'%',an:y===2026})),100);
+const d3w=K[2025].d3.w+K[2026].d3.w,d3l=K[2025].d3.l+K[2026].d3.l,fw=K[2025].fin.w+K[2026].fin.w,fl=K[2025].fin.l+K[2026].fin.l;
+$('combGap').innerHTML='<div><b>'+d3w+(L?'W ':'승 ')+d3l+(L?'L':'패')+'</b><span>'+(L?'Deciding-game matches, 2025-26':'3게임까지 간 경기, 2025~26')+'</span></div><div><b>'+fw+(L?'W ':'승 ')+fl+(L?'L':'패')+'</b><span>'+(L?'Finals, 2025-26 ('+Math.round(fw/(fw+fl)*100)+'%)':'결승전, 2025~26('+Math.round(fw/(fw+fl)*100)+'%)')+'</span></div>';
+$('combNote').textContent=L?'Win rate in matches where she lost the first game. Small samples in some years (2026: 6 matches). Source: '+asOf+'.':'첫 게임을 내줬던 경기의 승률이에요. 경기 수가 적은 해(올해 6경기)는 숫자가 크게 흔들려요. 출처: '+asOf+'.';}}
+/* 미니게임: 숫자가 막 올라가다가 목표(연승 수)에서 멈추기 */
+const G={run:false,lvl:1,t0:0,n:0,last:null,best:+(localStorage.getItem('gBest')||99),hits:+(localStorage.getItem('gHits')||0),tries:+(localStorage.getItem('gTries')||0),msg:''};
+function gSpeed(){return Math.min(70,13*Math.pow(1.3,G.lvl-1))}
+function renderGame(){const g=$('game');if(!g||G.run)return;const L=lang==='en',T=STREAK;g.className='quiz gm';
+g.innerHTML='<div class="gt">'+(L?'STOP EXACTLY AT '+T:'정확히 '+T+'에서 멈춰라')+'</div><div class="gn" id="gn">'+(G.last==null?'00':String(G.last).padStart(2,'0'))+'</div><div class="gtg">'+(L?'Her streak is '+T+'. Can you stop on it?':'안세영의 연승은 '+T+'. 숫자를 정확히 맞춰 보세요')+'</div><button class="gb" id="gb">'+(L?'START':'시작')+'</button><div class="gm1" id="gm1">'+G.msg+'</div><div class="gs">'+(L?'Level '+G.lvl+' · exact hits '+G.hits+' · tries '+G.tries+(G.best<99?' · closest miss '+G.best:''):'단계 '+G.lvl+' · 정확히 맞춘 횟수 '+G.hits+' · 도전 '+G.tries+'회'+(G.best<99?' · 가장 가까웠던 차이 '+G.best:''))+'</div>';
+$('gb').onclick=gPress;if(G.last!=null&&G.last===T)$('gn').classList.add('hit')}
+function gLoop(){if(!G.run)return;G.n=Math.floor((performance.now()-G.t0)/1000*gSpeed())%100;const e=$('gn');if(e)e.textContent=String(G.n).padStart(2,'0');requestAnimationFrame(gLoop)}
+function gPress(){const L=lang==='en',T=STREAK;if(!G.run){G.run=true;G.t0=performance.now()-Math.random()*5000;$('gb').textContent=L?'STOP!':'멈춰!';$('gm1').textContent='';$('gn').classList.remove('hit');requestAnimationFrame(gLoop);return}
+G.run=false;G.last=G.n;G.tries++;const d=Math.abs(G.n-T);localStorage.setItem('gTries',G.tries);
+if(d===0){G.hits++;G.lvl++;localStorage.setItem('gHits',G.hits);G.msg=L?'EXACTLY '+T+'! Speed up for level '+G.lvl+'.':'정확히 '+T+'! 안세영 연승이에요. 다음 단계 '+G.lvl+'는 더 빨라져요.';if(navigator.vibrate)navigator.vibrate([30,40,30]);const r=$('gn').getBoundingClientRect();['🏸','🎉','🔥','⭐','👏'].forEach((em,k)=>setTimeout(()=>fx(r.left+r.width/2+(Math.random()*120-60),r.top+30,em),k*60))}
+else{if(d<G.best){G.best=d;localStorage.setItem('gBest',d)}G.msg=(L?'Off by '+d+'. ':d+' 차이! ')+(d<=2?(L?'So close!':'아깝다, 거의 다 왔어요!'):d<=8?(L?'Not bad, try again.':'조금만 더, 다시 해 봐요.'):(L?'Try again.':'다시 한 번 해 봐요.'))}
+renderGame()}
+
+function renderExtra2(){const D=DATA;if(!D||!D.players)return;const L=lang==='en',nm=p=>L?p.en:p.ko,f1=x=>x.toFixed(1);const asOf=L?'badmintonpeople.com (walkovers excluded)':'badmintonpeople.com(워크오버 제외)';
+const est=D.players.map(p=>{const ss=p.seasons.slice().sort((a,b)=>b.y-a.y);let need=100,w=0,got=0,yrs=0;for(const s of ss){const n=s.w+s.l;if(!n)continue;const t=Math.min(need,n);w+=s.w*t/n;got+=t;need-=t;yrs++;if(need<=0)break}return{p,r:(p.id==='an'&&typeof D.last100==='object'&&D.last100&&D.last100.w!=null?D.last100.w/(D.last100.w+D.last100.l)*100:(p.id==='an'?98.0:w/got*100)),n26:(ss[0].w+ss[0].l),yrs,exact:p.id==='an'}}).sort((a,b)=>b.r-a.r);
+const an=est.find(x=>x.p.id==='an'),ot=est.filter(x=>x.p.id!=='an'),oavg=ot.reduce((s,x)=>s+x.r,0)/ot.length;
+$('p100Big').textContent=Math.round(an.r)+'%';$('p100BigT').textContent=L?'Same method for everyone. #2 is '+nm(ot[0].p)+' ('+Math.round(ot[0].r)+'%). An is counted from her real match log (exact 98.0%)':'모두 같은 방식으로 계산했어요. 2위는 '+nm(ot[0].p)+'('+Math.round(ot[0].r)+'%)이에요. 안세영은 실제 경기 기록으로 센 정확한 값(98.0%)이에요';
+barRows($('p100Bars'),est.map(x=>({n:nm(x.p),sub:(L?'2026: ':'올해 ')+x.n26+(L?' matches':'경기'),v:x.r,t:Math.round(x.r)+'%',an:x.p.id==='an'})),100);
+$('p100Gap').innerHTML='<div><b>+'+f1(an.r-ot[0].r)+(L?'pt':'%p')+'</b><span>'+(L?'Ahead of #2 ('+nm(ot[0].p)+')':'2위('+nm(ot[0].p)+')보다 더')+'</span></div><div><b>+'+f1(an.r-oavg)+(L?'pt':'%p')+'</b><span>'+(L?'Above the average of the other '+ot.length:'나머지 '+ot.length+'명 평균보다 더')+'</span></div>';
+$('p100Note').textContent=L?'Estimate: this season\'s matches plus part of the previous season(s) at that season\'s win rate, until 100 matches. Match-by-match logs for other players are not available. Source: '+asOf+'.':'안세영 외 선수는 추정값이에요(안세영은 실제 기록 기준). 올해 경기에 지난 시즌 경기를 그 시즌 승률대로 일부 더해 100경기를 채웠어요. 다른 선수의 경기별 기록은 구할 수 없어서 정확한 값은 아니에요. 출처: '+asOf+'.';
+const G2=D.legends;if(G2){const s=G2.seasons,t=G2.titles;const rr=x=>x.w/(x.w+x.l)*100;const a26=s[0],a25=s[1],mo=s[2],lc=s[3];
+$('legBig').textContent=f1(rr(a26))+'%';$('legBigT').textContent=L?'season win rate in 2026 (so far). Best ever for Momota (2019) was '+f1(rr(mo))+'% and Lee Chong Wei (2010) '+f1(rr(lc))+'%':'올해 시즌 승률(진행 중)이에요. 역대 최고라던 모모타 2019는 '+f1(rr(mo))+'%, 이종위 2010은 '+f1(rr(lc))+'%였어요';
+barRows($('legBars'),s.slice().sort((p,q)=>rr(q)-rr(p)).map(x=>({n:L?x.en:x.ko,sub:x.w+(L?'W ':'승 ')+x.l+(L?'L':'패'),v:rr(x),t:f1(rr(x))+'%',an:!!x.an})),100);
+const per=x=>x.w/x.l;
+$('legGap').innerHTML='<div><b>'+a25.w+(L?' wins':'승')+'</b><span>'+(L?'An 2025, most wins in a season ever. Momota '+mo.w+', Lee '+lc.w:'안세영 2025, 한 시즌 최다 승. 모모타 '+mo.w+'승, 이종위 '+lc.w+'승')+'</span></div><div><b>'+per(a25).toFixed(1)+'</b><span>'+(L?'wins per loss in 2025. Momota '+per(mo).toFixed(1)+', Lee '+per(lc).toFixed(1):'2025년 1패당 승수. 모모타 '+per(mo).toFixed(1)+', 이종위 '+per(lc).toFixed(1))+'</span></div><div><b>'+t[0].n+(L?' titles':'회')+'</b><span>'+(L?'titles in a season, tied with Momota. A 12th at the Finals makes it a new record':'시즌 우승. 모모타와 같은 역대 최다예요. 파이널스에서 우승하면 12회로 단독 신기록')+'</span></div>';
+$('legNote').textContent=(L?'Season records I could verify: ':'기록을 확인한 시즌만 비교했어요: ')+G2.src+(L?'. Momota and Lee are men; no women are included because verified season-by-season records are missing. Lin Dan and Susi Susanti are not included. Updated after the World Tour Finals.':'. 모모타·이종위는 남자 선수예요. 여자 선수는 시즌별 경기 기록을 확인하지 못해 뺐고, 린단·수산티도 같은 이유로 뺐어요. 월드투어 파이널스 결과가 나오면 갱신해요.')}}
+function renderFun(){const D=DATA,L=lang==='en';if(!D)return;const ended=ENDED!=null;const S=cstats(D);
+ $('b02').textContent=ended?STREAK:(GOAL-STREAK);$('b02t').textContent=ended?(L?'straight wins, final streak':'연승으로 마감, 기록은 남았어요'):(L?'more wins for a new world record (60)':'경기만 더 이기면 60연승, 새 세계 기록');
+ $('b04').textContent=ended?STREAK:Math.max(0,59-STREAK);$('b04t').textContent=ended?(L?'wins in the streak vs 59':'연승 (수산티 59)'):(L?'wins to tie Susanti':'경기 더 이기면 수산티 59연승과 동률');
+ $('cheerN').textContent=cheerN;initGlobalCheer();
+ const pr=D.peers.slice(),mxp=pr.filter(p=>p.l).sort((a,b)=>b.l-a.l)[0];$('lossT').textContent=L?'WHILE '+mxp.en.toUpperCase()+' LOST '+mxp.l+' TIMES, AN LOST ONCE':mxp.ko+'이(가) '+mxp.l+'번 지는 동안, 안세영은 1번';
+ $('loss').innerHTML=pr.slice().sort((a,b)=>b.l-a.l).map((p,i)=>'<div class="lossrow'+(p.ko==='안세영'?' an':'')+'"><span class="nmx">'+(L?p.en:p.ko)+'</span><span class="xs">'+Array.from({length:p.l},(_,k)=>'<i style="animation-delay:'+(i*80+k*35)+'ms">✕</i>').join('')+'</span><span class="cnt">'+p.l+'</span></div>').join('');
+ $('lossN').textContent=(L?'2026 singles losses, walkovers excluded. ':'2026 단식 패배 횟수, 워크오버 제외. ')+D.peersAsOf;
+ const a=D.seasons[D.seasons.length-1],f=D.seasons.filter(x=>x!==a&&x.w+x.l>=10).sort((p,q)=>p.w/(p.w+p.l)-q.w/(q.w+q.l))[0],rf=f.w/(f.w+f.l)*100,ra=a.w/(a.w+a.l)*100;
+ $('b06').textContent='+'+(ra-rf).toFixed(1)+'%p';$('b06t').textContent=L?'From her lowest year, '+f.y+' ('+rf.toFixed(1)+'%), to '+a.y+' ('+ra.toFixed(1)+'%)':'최저 '+f.y+'년 '+rf.toFixed(1)+'% → '+a.y+'년 '+ra.toFixed(1)+'%';
+ $('wpl').innerHTML='<div><b>'+(f.w/f.l).toFixed(1)+(L?' W':'승')+'</b><span>'+f.y+'</span></div><div><b>'+(a.w/a.l).toFixed(0)+(L?' W':'승')+'</b><span>'+a.y+'</span></div>';
+ const g=D.peers[0].rate-D.peers[1].rate;$('b07').textContent='+'+g.toFixed(1)+'%p';$('b07t').textContent=L?'ahead of #2 ('+D.peers[1].en+') in 2026 win rate':'2위('+D.peers[1].ko+')보다 높은 2026 승률';
+ const days=Math.floor(((ENDED||new Date())-KST_START)/86400000);$('b08').textContent=days;$('b08t').textContent=L?'days without a loss, since Mar 9':'일 동안 한 번도 안 졌어요 (3/9부터)';
+ $('b09').textContent=D.poty.find(p=>p.an).age;$('b09t').textContent=L?'her age at the first award (2023), youngest in this table':'첫 수상(2023) 때 나이, 이 표의 수상자 중 가장 어려요';
+ const SQ=seq100(),n=SQ.length,w=SQ.filter(r=>r==='W').length;$('b10').textContent=(w/n*100).toFixed(1)+'%';$('b10t').textContent=L?'last 100 matches ('+w+'W '+(n-w)+'L)':'최근 100경기 '+w+'승 '+(n-w)+'패';
+ const s2=D.seasons.slice(-2),w2=s2[0].w+s2[1].w,l2=s2[0].l+s2[1].l;
+ $('mini').innerHTML=[[((S.n-S.three)/S.n*100).toFixed(0)+'%',L?S.n+' matches: '+(S.n-S.three)+' won 2-0, '+S.three+' went to a 3rd game':S.n+'경기 중 '+(S.n-S.three)+'경기는 세트를 하나도 안 내주고 2-0으로 이겼어요 (나머지 '+S.three+'경기는 2-1)'],[(S.pf/S.n).toFixed(1)+' : '+(S.pa/S.n).toFixed(1),L?'avg points per match (all sets added), An : opponent':'한 경기 평균 점수 (세트 합계) 안세영 : 상대'],[S.min+(L?' pts':'점'),L?'fewest points the opponent scored in a win ('+S.minD+', 21-6 21-4)':'상대가 가장 적게 낸 점수 ('+S.minD+', 21-6 21-4)'],[(w2/(w2+l2)*100).toFixed(1)+'%',L?'last 2 seasons: '+w2+'W '+l2+'L ('+(w2+l2)+' matches)':'최근 2시즌 '+w2+'승 '+l2+'패 ('+(w2+l2)+'경기)']].map(x=>'<div class="card"><div class="v">'+x[0]+'</div><div class="s">'+x[1]+'</div></div>').join('');
+ $('miniA').innerHTML=$('mini').innerHTML;$('bA').textContent=STREAK;$('bAt').textContent=L?'straight wins. The streak ended, the stats go on':'연승으로 마감했어요. 기록은 계속 쌓여요';
+ const lo=Math.round((D.seasons[D.seasons.length-1].w+23)),hi=D.seasons[D.seasons.length-1].w+27;
+ $('l100note').textContent=(L?'Last 100 = 2026 (73 matches, 72W 1L) + the last 27 of 2025 (1 loss). Sources: badmintonpeople.com ('+D.peersAsOf.slice(0,7)+'), BWF. Each square is one match, red = loss.':'최근 100경기 = 올해 73경기(72승 1패) + 2025년 마지막 27경기(1패). 출처는 badmintonpeople.com('+D.peersAsOf.slice(0,7)+' 기준)과 BWF예요. 네모 한 칸이 한 경기, 빨강은 패배예요.');
+ const P=D.peersLast25;$('b11').textContent=P.rows[0].w+'/'+P.n;$('b11t').textContent=L?'wins in the last '+P.n+'. #2 '+P.rows[1].en+': '+P.rows[1].w:'최근 '+P.n+'경기 전승. 2위 '+P.rows[1].ko+': '+P.rows[1].w+'승';
+ if(!_init){_init=true;
+  $('cheerBtn').addEventListener('click',e=>{cheerN++;localStorage.setItem('cheerN',cheerN);cheerMine=(cheerMine||0)+1;localStorage.setItem('cheerMine2',cheerMine);gcheer.pend++;if(gcheer.total!=null)gcheer.total++;showCheer();const r=$('cheerBtn').getBoundingClientRect();['🏸','❤️','👏','🔥','⭐'].forEach((em,k)=>setTimeout(()=>fx(r.left+r.width/2+(Math.random()*80-40),r.top+20,em),k*50));if(navigator.vibrate)navigator.vibrate(15)});
+    const pp=k=>{const L=lang==='en',S=cstats(DATA),t=k?S.three:S.n-S.three;$('predr').innerHTML='<b style="color:#fff;font-size:15px">'+(k?(L?'2-1 thriller':'2-1 접전'):(L?'2-0 straight':'2-0 완승'))+': '+t+'/'+S.n+' ('+(t/S.n*100).toFixed(0)+'%)</b><br>'+(L?'of her 2026 wins in the log. Just for fun, not a forecast.':'올해 승리 기록 중 이렇게 끝난 경기예요. 재미로 보는 거예요, 예측이 아니에요.')};
+  $('p20').onclick=()=>pp(0);$('p21').onclick=()=>pp(1);
+ }
+ renderGame();renderExtra();renderExtra2();}
+const _rd=renderData;renderData=function(){_rd();renderFun()};
+
+const _al=applyLang;applyLang=function(){_al();renderData()};
+applyLang();tick();setInterval(tick,250);requestAnimationFrame(frame);
+</script></body></html>
